@@ -1,0 +1,324 @@
+{
+  "fund_name": "Bharat Ke Veer",
+  "slug": "bharat-ke-veer",
+  "date": "05 October 2025",
+  "category": "armed-forces-fund",
+  "official_url": "https://bharatkeveer.gov.in",
+  "tags": [
+    "fund",
+    "india",
+    "armed forces",
+    "paramilitary",
+    "CAPF"
+  ],
+  "data_quality": "A",
+  "details": {
+    "identity_and_origin": {
+      "official_names_and_aliases": {
+        "primary_name": "Bharat Ke Veer (भारत के वीर)",
+        "english_translation": "Warriors of India / India's Bravehearts",
+        "aliases": [
+          "BKV",
+          "Bharat Ke Veer Fund",
+          "Bharat Ke Veer Trust"
+        ],
+        "portal_domain": "bharatkeveer.gov.in"
+      },
+      "establishment_and_legal_basis": {
+        "portal_launch_date": "April 9, 2017 (on CRPF Valour Day)",
+        "trust_establishment_date": "July 23, 2018",
+        "legal_basis": "Trust created by Ministry of Home Affairs, under Section 64 of Indian Trust Act, 1882."
+      },
+      "founders_and_inaugural_details": {
+        "conceptualized_by": "Actor Akshay Kumar",
+        "launched_by": "Union Home Minister Rajnath Singh and Akshay Kumar",
+        "venue": "New Delhi",
+        "technical_partners": [
+          "National Informatics Centre (NIC)",
+          "State Bank of India"
+        ]
+      },
+      "governing_body_and_trustees": {
+        "trust_structure": "Created under Section 64 of Indian Trust Act, 1882",
+        "trustees_ex_officio": [
+          "Home Secretary, Government of India (Settlor and Chairman)",
+          "Director General, Central Reserve Police Force",
+          "Director General, Border Security Force",
+          "Director General, Assam Rifles",
+          "Additional Director General, Central Industrial Security Force (Woman Trustee)",
+          "Inspector General Administration, Central Reserve Police Force"
+        ],
+        "special_invitees": [
+          "Akshay Kumar (Actor and Initiative Conceptualizer)",
+          "P. Gopichand (Former National Badminton Champion, Padma Bhushan)"
+        ],
+        "corpus_fund_management_committee": "Equal number of eminent persons of repute and senior government officials who decide equitable fund distribution."
+      },
+      "sources": [
+        "PIB Release dated April 9, 2017[6]",
+        "MHA Annual Report 2022-23[10]",
+        "Official Twitter clarification by Bharat Ke Veer[22]",
+        "Trust Documentation[41]"
+      ]
+    },
+    "purpose_and_beneficiaries": {
+      "objectives": "To provide a transparent, direct digital platform for citizens to contribute financially to the families of Central Armed Police Force (CAPF) and Assam Rifles personnel who have sacrificed their lives in the line of duty since January 1, 2016.",
+      "beneficiaries": {
+        "primary": "Next of Kin (NoK) and families of martyred personnel from CAPFs.",
+        "forces_covered": [
+          "Central Reserve Police Force (CRPF)",
+          "Border Security Force (BSF)",
+          "Central Industrial Security Force (CISF)",
+          "Indo-Tibetan Border Police (ITBP)",
+          "Sashastra Seema Bal (SSB)",
+          "Assam Rifles (AR)",
+          "National Security Guard (NSG)",
+          "National Disaster Response Force (NDRF)"
+        ],
+        "eligibility_period": "Personnel martyred from January 1, 2016 onwards."
+      },
+      "types_of_relief": [
+        {
+          "type": "Direct Financial Assistance",
+          "details": "Up to ₹25 lakh per braveheart family (increased from ₹15 lakh on October 10, 2023)."
+        },
+        {
+          "type": "Corpus Fund Support",
+          "details": "Unlimited donations to general fund for equitable distribution based on need."
+        },
+        {
+          "type": "Welfare Support Programs",
+          "details": "Education assistance, healthcare support, long-term family rehabilitation."
+        },
+        {
+          "type": "Minimum Support Guarantee",
+          "details": "Trust ensures minimum ₹1 crore total support from all government sources combined."
+        },
+        {
+          "type": "Enhanced Support",
+          "details": "₹10 lakh assistance to parents of married martyrs (implemented from May 2020)."
+        }
+      ],
+      "sources": [
+        "Official Bharat Ke Veer Website[4]",
+        "PIB Press Release 2024[7]",
+        "Google Play Store App Description[37]",
+        "Current Website Guidelines[4]"
+      ]
+    },
+    "legal_and_governance": {
+      "legal_status": "Government-administered Trust under Ministry of Home Affairs.",
+      "relevant_acts_and_rules": [
+        "Indian Trust Act, 1882 (Section 64)",
+        "Income Tax Act, 1961 (Section 80G exemption)",
+        "Foreign Contribution Regulation Act, 2010 (FCRA)",
+        "Chartered Accountants Act and Government audit norms"
+      ],
+      "audit_requirements": "Annual audits conducted by qualified Chartered Accountants. Separate audits for SBI Savings Account and SBI FCRA Account. Reports published online.",
+      "transparency": "All audit reports are public and available for download. A real-time dashboard shows live contributor statistics and fund utilization.",
+      "sources": [
+        "Bharat Ke Veer Website Audit Reports Section[27]",
+        "Legal Clarification by BKV Trust[22]",
+        "Official Guidelines[4]",
+        "Trust Documentation[41]"
+      ]
+    },
+    "financials": {
+      "sources_of_funding": [
+        "Individual Donations",
+        "Corporate Contributions (CSR)",
+        "Public Sector Units",
+        "Online Platforms (UPI, Net Banking, Cards)",
+        "Offline Contributions (Cheques)",
+        "Foreign Contributions (FCRA account)"
+      ],
+      "corpus_and_disbursement": {
+        "historical_peak_collection_2017_2019": "₹299.76 Crores",
+        "total_disbursed_as_of_2024": "₹76.97 Crores",
+        "current_activity_sept_2025": "173 active contributors, 187 total contributions"
+      },
+      "annual_collection_2017_2019": [
+        {
+          "year": 2017,
+          "direct_to_noks_cr": 11,
+          "corpus_fund_cr": 6.4,
+          "total_collection_cr": 17.4,
+          "cumulative_total_cr": 17.4
+        },
+        {
+          "year": 2018,
+          "direct_to_noks_cr": 6.58,
+          "corpus_fund_cr": 19.43,
+          "total_collection_cr": 26.01,
+          "cumulative_total_cr": 43.41
+        },
+        {
+          "year": "2019 (up to June 18)",
+          "direct_to_noks_cr": 14.2,
+          "corpus_fund_cr": 242.15,
+          "total_collection_cr": 256.35,
+          "cumulative_total_cr": 299.76
+        }
+      ],
+      "force_wise_distribution_analysis_as_of_2019": [
+        {
+          "force": "CRPF",
+          "amount_cr": 11.11,
+          "percentage": 68.2
+        },
+        {
+          "force": "BSF",
+          "amount_cr": 3.3,
+          "percentage": 20.3
+        },
+        {
+          "force": "Assam Rifles",
+          "amount_cr": 1.69,
+          "percentage": 10.4
+        },
+        {
+          "force": "SSB",
+          "amount_cr": 0.18,
+          "percentage": 1.1
+        }
+      ],
+      "audit_reports_portal": "https://bharatkeveer.gov.in/onlineReports",
+      "sources": [
+        "PIB Press Release June 2019[23]",
+        "MHA Annual Report[10]",
+        "Financial Dashboard Data[18]",
+        "Official Twitter Update October 2024[100]",
+        "Audit Reports Portal[27]"
+      ]
+    },
+    "major_events_and_publicity": {
+      "milestones": [
+        {
+          "date": "April 9, 2017",
+          "event": "Portal and mobile app launch"
+        },
+        {
+          "date": "July 23, 2018",
+          "event": "Formal Trust establishment"
+        },
+        {
+          "date": "January 20, 2018",
+          "event": "Official anthem launch by Kailash Kher, raising ₹12.93 crore"
+        },
+        {
+          "date": "September 2018",
+          "event": "Income Tax exemption under Section 80G approved"
+        },
+        {
+          "date": "October 10, 2023",
+          "event": "Individual donation cap increased from ₹15 lakh to ₹25 lakh"
+        },
+        {
+          "date": "2024",
+          "event": "Total disbursements reached ₹76.97 crores"
+        }
+      ],
+      "pr_campaigns": [
+        "Official Anthem 'Bharat Ke Veer' by Kailash Kher.",
+        "Integration with Digital India initiatives.",
+        "Sustained promotional activities by Akshay Kumar."
+      ],
+      "criticism_and_controversies": [
+        "Slow initial growth as per RTI investigation.",
+        "Minimal overseas donations.",
+        "Concerns about the gap between funds collected and disbursed."
+      ],
+      "key_media_headlines": [
+        "\"Bharat Ke Veer portal has disbursed more than Rs.76.97 crores\" - Official Twitter Update October 2024[100]",
+        "\"Akshay Kumar's Bharat Ke Veer app gets 8 crore rupees in 2 months\" - OneIndia[17]",
+        "\"Contributions to 'Bharat Ke Veer' exempted from income tax\" - Times of India[25]"
+      ],
+      "sources": [
+        "Business Standard Report 2018[54]",
+        "Financial Express Investigation[87]",
+        "Official Twitter Updates[100]",
+        "Economic Times Reports[10,11]",
+        "PIB Launch Coverage[6]"
+      ]
+    },
+    "operations_and_distribution": {
+      "disbursement_channels": [
+        "Direct Bank Transfer to Next of Kin accounts.",
+        "Corpus Fund Distribution managed by a committee.",
+        "Technical processing by State Bank of India and NIC."
+      ],
+      "approval_process": [
+        "Martyrdom Verification by respective force headquarters.",
+        "NoK Documentation verification and upload.",
+        "Donor selection of specific braveheart or corpus fund.",
+        "SBI processes payment and generates receipt.",
+        "Automated tax exemption certificate generation within 24-72 hours."
+      ],
+      "eligibility_criteria": "All personnel from 8 Central Armed Police Forces under MHA, martyred from January 1, 2016 onwards.",
+      "sources": [
+        "Official Website Guidelines[4]",
+        "NIC Technical Specifications[50]",
+        "SBI Partnership Details",
+        "Trust Operational Framework[41]"
+      ]
+    },
+    "money_flows_and_donation_channels": {
+      "donation_platforms": [
+        "Primary Website: bharatkeveer.gov.in with integrated SBI payment gateway.",
+        "Mobile Applications: Android and iOS apps."
+      ],
+      "donation_caps": {
+        "individual_braveheart": "₹25 lakh maximum per family (from Oct 10, 2023).",
+        "corpus_fund": "No limit.",
+        "alert_mechanism": "Automated donor notification when individual cap is reached."
+      },
+      "tax_exemption_rules_80g": {
+        "status": "50% tax deduction with qualifying limits.",
+        "pan": "AADTB5021D",
+        "validity": "From Financial Year 2018-19 onwards.",
+        "certificate_generation": "Automated online certificate within 24-72 hours."
+      },
+      "historical_donation_data": [
+        {
+          "year": 2017,
+          "collection_type": "Combined",
+          "amount_cr": 17.4,
+          "growth_rate_percent": "Base Year",
+          "cumulative_cr": 17.4
+        },
+        {
+          "year": 2018,
+          "collection_type": "Combined",
+          "amount_cr": 26.01,
+          "growth_rate_percent": 49.5,
+          "cumulative_cr": 43.41
+        },
+        {
+          "year": "2019 (up to June 18)",
+          "collection_type": "Combined",
+          "amount_cr": 256.35,
+          "growth_rate_percent": 885.7,
+          "cumulative_cr": 299.76
+        },
+        {
+          "year": "2024 (through)",
+          "collection_type": "Disbursed",
+          "amount_cr": 76.97,
+          "growth_rate_percent": null,
+          "cumulative_cr": null
+        }
+      ],
+      "payment_methods_available": [
+        "Online: UPI, Net Banking, Credit/Debit Cards, Digital Wallets",
+        "Offline: Cheques payable to \"Bharat Ke Veer\"",
+        "International: Foreign cheques and wire transfers through FCRA account"
+      ],
+      "sources": [
+        "Official Donation Guidelines[4]",
+        "Tax Exemption Certificate Documentation[58]",
+        "Payment Process Framework[60]",
+        "Current Dashboard Statistics[18]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "fund_name": "National Defence Fund",
+  "slug": "national-defence-fund",
+  "date": "2025-10-05",
+  "category": "armed-forces-fund",
+  "official_url": "https://ndf.gov.in",
+  "tags": [
+    "fund",
+    "india",
+    "armed forces",
+    "national-defence"
+  ],
+  "data_quality": "A",
+  "details": {
+    "identity_and_origin": {
+      "official_names": "National Defence Fund (NDF)",
+      "established": "1962, during the aftermath of the Sino-Indian War.",
+      "legal_basis": "Government initiative under Prime Minister's Office administration.",
+      "founder": "Government of India, Prime Minister's Office.",
+      "governing_body": {
+        "name": "Executive Committee",
+        "chairperson": "Prime Minister of India",
+        "members": [
+          "Defence Minister",
+          "Finance Minister",
+          "Home Minister"
+        ],
+        "treasurer": "Finance Minister",
+        "secretary": "Joint Secretary, PMO"
+      },
+      "administrative_structure": "Accounts maintained with Reserve Bank of India.",
+      "sources": [
+        "Prime Minister's Office official website",
+        "Ministry of Defence records",
+        "Wikipedia historical documentation",
+        "Vision IAS archives"
+      ]
+    },
+    "purpose_and_beneficiaries": {
+      "objectives": "To take charge of voluntary donations in cash and kind received for promotion of the national defence effort and to decide on their utilization, with a focus on welfare activities.",
+      "beneficiary_categories": [
+        "Members of the Armed Forces (Army, Navy, Air Force)",
+        "Para Military Forces personnel (CRPF, BSF, etc.)",
+        "Railway Protection Force personnel",
+        "State Police Personnel (martyred in terror/Naxal attacks, added from 2019-20)",
+        "Dependents including widows and children",
+        "Special Protection Group (SPG) personnel and their families"
+      ],
+      "types_of_relief_and_support": [
+        "Educational Scholarships (PMSS)",
+        "Immediate Relief for families of deceased personnel",
+        "Welfare Grants",
+        "Resource Support (books and reading materials)",
+        "Emergency Support during conflicts"
+      ],
+      "sources": [
+        "NDF official website",
+        "Prime Minister's Office documentation",
+        "Ministry of Defence circulars",
+        "PMSS guidelines"
+      ]
+    },
+    "legal_and_governance": {
+      "legal_status": "Government Fund under Prime Minister's Office administration.",
+      "account_management": "Reserve Bank of India maintains all fund accounts.",
+      "pan_registration": "AAAGN0009F",
+      "banking_partner": "State Bank of India (exclusive collection bank).",
+      "governance_structure": "An Executive Committee comprising the Prime Minister (Chairperson), Defence Minister, Finance Minister, and Home Minister.",
+      "audit_and_transparency": "Annual income and expenditure statements are published. Subject to RTI Act and parliamentary oversight.",
+      "tax_exemption_status": "100% deduction available under Section 80(G) of Income Tax Act.",
+      "sources": [
+        "NDF official documentation",
+        "PMO governance guidelines",
+        "Income Tax Act provisions",
+        "RTI audit reports"
+      ]
+    },
+    "financials": {
+      "funding_sources": "Voluntary contributions from individuals, organizations, trusts, companies. No government budgetary support accepted. Conditional donations are not accepted.",
+      "financial_performance_recent_five_years": [
+        {
+          "financial_year": "2020-21",
+          "receipts_cr": 87.04,
+          "expenditure_cr": 52.51,
+          "balance_cr": 1284.49
+        },
+        {
+          "financial_year": "2021-22",
+          "receipts_cr": 90.64,
+          "expenditure_cr": 70.75,
+          "balance_cr": 1304.38
+        },
+        {
+          "financial_year": "2022-23",
+          "receipts_cr": 110.74,
+          "expenditure_cr": 77.76,
+          "balance_cr": 1337.36
+        },
+        {
+          "financial_year": "2023-24",
+          "receipts_cr": 119.29,
+          "expenditure_cr": 60.43,
+          "balance_cr": 1396.22
+        },
+        {
+          "financial_year": "2024-25",
+          "receipts_cr": 130.95,
+          "expenditure_cr": 78.79,
+          "balance_cr": 1448.38
+        }
+      ],
+      "historical_corpus_growth": [
+        {
+          "year": 2004,
+          "corpus_cr": 106
+        },
+        {
+          "year": 2021,
+          "corpus_cr": 1284.49
+        },
+        {
+          "year": 2025,
+          "corpus_cr": 1448.38
+        }
+      ],
+      "sources": [
+        "NDF official financial statements",
+        "PMO annual reports",
+        "Income Tax Department notifications",
+        "Ministry of Defence Annual Report 2004"
+      ]
+    },
+    "major_events_and_publicity": {
+      "historical_milestones": [
+        {
+          "year": 1962,
+          "event": "Fund established during Sino-Indian War."
+        },
+        {
+          "year": "2006-07",
+          "event": "Introduction of Prime Minister's Scholarship Scheme (PMSS)."
+        },
+        {
+          "year": 2019,
+          "event": "Digital transformation with enhanced online platforms."
+        }
+      ],
+      "nizam_of_hyderabad_contribution_1965": {
+        "historical_claim": "Public belief of 5,000 kg gold donation.",
+        "rti_clarification_2019": "Actual contribution was 425 kg gold.",
+        "nature_of_transaction": "Investment in National Defence Gold Scheme at 6.5% interest, not an outright donation."
+      },
+      "recent_controversies": {
+        "nizam_gold_donation_myth": "Resolved in 2019-2020 through RTI and family confirmation.",
+        "fake_whatsapp_campaign_2025": "Fraudulent messages with fake bank details were circulated, requiring PIB fact-check alerts."
+      },
+      "sources": [
+        "Historical archives",
+        "PIB releases",
+        "RTI responses",
+        "Media coverage analysis",
+        "RBI museum documentation"
+      ]
+    },
+    "operations_and_distribution": {
+      "primary_program_pmss": {
+        "inception": "Academic year 2006-07",
+        "expansion_2019_20": "Extended to State Police Personnel martyred in terror/Naxal attacks.",
+        "total_annual_scholarships": 8150,
+        "scholarship_amounts_onwards_2019_20": {
+          "girls": "₹3,000/month",
+          "boys": "₹2,500/month"
+        },
+        "cumulative_impact_2006_24": {
+          "total_scholarships_disbursed": 49189,
+          "total_amount_disbursed_rs": "139,94,16,750"
+        }
+      },
+      "other_grants": [
+        {
+          "name": "SPG Family Welfare Fund",
+          "amount": "Rs. 15 lakh released annually."
+        },
+        {
+          "name": "Books and Reading Materials Grant",
+          "amount": "Rs. 126.50 lakh annually, distributed among Army, Air Force, Navy, and Coast Guard."
+        }
+      ],
+      "application_and_processing": "Managed through the National Scholarship Portal (scholarships.gov.in) since 2022-23. Selection is merit-based.",
+      "sources": [
+        "PMSS implementation guidelines",
+        "National Scholarship Portal data",
+        "Ministry of Defence circulars",
+        "PIB release data"
+      ]
+    },
+    "money_flows_and_donation_channels": {
+      "primary_digital_channels": [
+        "https://ndf.gov.in/en/online-donation",
+        "https://pmindia.gov.in",
+        "www.onlinesbi.com"
+      ],
+      "digital_payment_methods": [
+        "Net Banking",
+        "UPI Payments",
+        "Digital Wallets",
+        "Credit/Debit Cards",
+        "NEFT/RTGS/IMPS"
+      ],
+      "official_banking_infrastructure": {
+        "account_holder": "National Defence Fund",
+        "bank": "State Bank of India, Institutional Division, New Delhi",
+        "account_number": "11084239799",
+        "ifsc_code": "SBIN0000691",
+        "swift_code": "SBININBB104"
+      },
+      "physical_donation_method": "Cheque/Demand Draft payable to \"NATIONAL DEFENCE FUND\" and sent to the PMO, South Block, New Delhi.",
+      "tax_benefits": "100% tax deduction on all contributions under Section 80(G).",
+      "prohibited_sources": [
+        "Government budgetary allocations",
+        "PSU balance sheet contributions",
+        "Conditional donations"
+      ],
+      "sources": [
+        "Official NDF website",
+        "PMO financial documentation",
+        "SBI banking confirmation",
+        "Income Tax Department guidelines"
+      ]
+    }
+  }
+}

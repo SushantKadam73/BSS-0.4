@@ -94,19 +94,39 @@ const Footer = () => {
 
         {/* Copyright */}
         <div style={{
-          borderTop: '1px solid var(--border-light)',
+          borderTop: '2px solid var(--border-medium)',
           paddingTop: '30px',
           display: 'flex',
-          justifyContent: 'space-between',
+          flexDirection: 'column',
+          gap: '16px',
           alignItems: 'center',
-          flexWrap: 'wrap',
-          gap: '20px'
+          textAlign: 'center'
         }}>
-          <p className="caption" style={{ color: 'var(--text-muted)' }}>
-            © 2025 Bhartiya Sena Seva. Independent Research Aggregator.
-          </p>
-          <p className="caption" style={{ color: 'var(--text-muted)' }}>
-            All official fund data sourced from government portals.
+          <div style={{ 
+            display: 'flex', 
+            flexWrap: 'wrap', 
+            justifyContent: 'center', 
+            gap: '8px 24px',
+            marginBottom: '8px'
+          }}>
+            <p className="caption" style={{ color: 'var(--text-secondary)', margin: 0 }}>
+              © 2025 Bhartiya Sena Seva. Independent Research Aggregator.
+            </p>
+            <span style={{ color: 'var(--text-secondary)' }}>•</span>
+            <p className="caption" style={{ color: 'var(--text-secondary)', margin: 0 }}>
+              All official fund data sourced from government portals.
+            </p>
+          </div>
+          
+          <p className="body-small" style={{ 
+            color: 'var(--brand-primary)', 
+            display: 'flex', 
+            alignItems: 'center', 
+            gap: '8px',
+            fontWeight: 600,
+            margin: 0
+          }}>
+            Made with <span style={{ fontSize: '1.2rem' }}>❤️</span> from India
           </p>
         </div>
       </div>
@@ -114,6 +134,12 @@ const Footer = () => {
       <style>{`
         footer a:hover {
           color: var(--brand-primary) !important;
+        }
+        
+        @media (max-width: 767px) {
+          footer {
+            padding: 60px 20px 30px !important;
+          }
         }
       `}</style>
     </footer>

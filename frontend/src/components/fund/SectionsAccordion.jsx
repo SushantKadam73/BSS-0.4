@@ -18,7 +18,7 @@ const SectionsAccordion = ({ sections = {}, order = [] }) => {
               </AccordionTrigger>
               <AccordionContent>
                 <div className="prose prose-invert" style={{ background: 'var(--bg-page)', border: '1px solid var(--border-medium)', borderRadius: 8, padding: 16 }}>
-                  <ReactMarkdown remarkPlugins={[remarkGfm]}>{val?.md || ''}</ReactMarkdown>
+                  <ReactMarkdown remarkPlugins={[remarkGfm]}>{typeof val === 'string' ? val : val?.md || ''}</ReactMarkdown>
                 </div>
               </AccordionContent>
             </AccordionItem>

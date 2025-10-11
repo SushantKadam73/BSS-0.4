@@ -14,18 +14,32 @@ const HeroSection = () => {
       padding: '120px 40px 80px'
     }}>
       {/* Background Image */}
-      <div className="hero-background">
+      <div className="hero-background" style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        overflow: 'hidden'
+      }}>
         <img
           src="/images/flag and soldiers_1755323045336.png"
           alt="Indian Armed Forces"
           className="hero-image"
           style={{
             objectFit: 'cover',
+            objectPosition: 'center center',
             width: '100%',
-            height: '100%'
+            height: '100%',
+            display: 'block'
           }}
         />
         <div className="hero-overlay" style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
           opacity: 0.8,
           background: 'linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0.4) 100%)'
         }}></div>

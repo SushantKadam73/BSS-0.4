@@ -6,14 +6,14 @@ import FeaturedFunds from '../components/home/FeaturedFunds';
 import NewsHighlights from '../components/home/NewsHighlights';
 import ImpactStories from '../components/home/ImpactStories';
 
-// Import JSON data directly
-import fundsData from '../data/funds.json';
+// Import data from new structure
+import { ALL_FUNDS } from '../data/funds/index.js';
 import impactStatsData from '../data/impact_stats.json';
 import staticData from '../data/static_data.json';
 
 const HomePage = () => {
   const impactStats = impactStatsData;
-  const funds = fundsData;
+  const funds = ALL_FUNDS;
   const causes = staticData.cause_categories || [];
   const news = staticData.news_highlights || [];
   const stories = staticData.impact_stories || [];

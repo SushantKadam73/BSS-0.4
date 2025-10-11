@@ -54,6 +54,49 @@ The platform currently aggregates research on three major funds:
 ### Phase 1: Core Design, Structure & Development ✅
 **Status**: Completed (v2.0)
 
+### Phase 1.5: Architecture Refactor & UI/UX Enhancement ✅  
+**Status**: Completed (January 2025)
+
+#### Major Changes:
+1. **Data Migration**: JSON files → JavaScript modules
+   - Fund data now in `frontend/src/data/funds/*.js`
+   - Component registry system for dynamic rendering
+   - Indian number formatting utility functions
+
+2. **Fund Detail Page Redesign**:
+   - 2-pane responsive layout (left nav + content)
+   - Sticky navigation (desktop), dropdown (mobile <768px)
+   - 6 custom section components (RichText, FinancialTable, Timeline, BankAccounts, MediaGallery, SourceList)
+   - Gratitude section + Contribute CTA
+
+3. **Data Accuracy Fixes**:
+   - BKV amount corrected: ₹76.97 Cr (was ₹77 Cr)
+   - Bank IFSC codes cleaned (removed [8][12] brackets)
+   - All numbers use Indian formatting (1,72,133 not 172,133)
+
+4. **UI Improvements**:
+   - Footer visibility fixed (text-secondary color)
+   - Added "Made with ❤️ from India"
+   - Hero image positioning fixed
+   - 2px borders (was 1px)
+   - ScrollToTop on all page changes
+
+5. **Technical Fixes**:
+   - Webpack deprecation warnings fixed (setupMiddlewares)
+   - Import paths with explicit .js extensions
+   - Build compiles successfully with no errors
+
+**New Files Created** (27):
+- `utils/formatters.js`, `utils/scrollUtils.js`
+- `data/funds/index.js` + 3 fund data modules
+- `components/fund/sections/` (6 section components + registry)
+- `components/fund/FundDetailLayout.jsx`, `SectionNav.jsx`, `GratitudeSection.jsx`, `ContributeCTA.jsx`
+- `PRD_PHASE1.md`, `PRD_PHASE2.md`, `PROJECT_STRUCTURE.md`, `SYSTEM_DESIGN.md`, `UI_DESIGN_STRUCTURE.md`, `MEMORIES.md`
+
+**Modified Files** (7):
+- `App.js`, `FundDetailPage.jsx`, `FundDirectoryPage.jsx`, `HomePage.jsx`
+- `Footer.jsx`, `HeroSection.jsx`, `craco.config.js`
+
 #### Deliverables:
 1. **Landing Page (Homepage)**
    - Hero section with emotional imagery

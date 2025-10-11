@@ -2,12 +2,13 @@ import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, Filter, ExternalLink } from 'lucide-react';
 
-// Import JSON data directly
-import fundsData from '../data/funds.json';
+// Import fund data from new structure
+import { ALL_FUNDS, getAllCategories } from '../data/funds/index.js';
+import { formatCrores, formatIndianNumber } from '../utils/formatters';
 
 const FundDirectoryPage = () => {
-  const [funds] = useState(fundsData);
-  const [filteredFunds, setFilteredFunds] = useState(fundsData);
+  const [funds] = useState(ALL_FUNDS);
+  const [filteredFunds, setFilteredFunds] = useState(ALL_FUNDS);
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
   const navigate = useNavigate();
@@ -17,27 +18,25 @@ const FundDirectoryPage = () => {
 
     // Filter by category
     if (selectedCategory !== 'all') {
-      result = result.filter(fund => fund.category === selectedCategory);
+      result = result.filter(fund => fund.meta.category === selectedCategory);
     }
 
     // Filter by search term
     if (searchTerm) {
       result = result.filter(fund =>
-        fund.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        fund.short_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        fund.description.toLowerCase().includes(searchTerm.toLowerCase())
+        fund.meta.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        fund.meta.shortName.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        fund.meta.tagline?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        fund.meta.managedBy?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        fund.beneficiaryTypes?.some(type => type.toLowerCase().includes(searchTerm.toLowerCase())) ||
+        fund.supportTypes?.some(type => type.toLowerCase().includes(searchTerm.toLowerCase()))
       );
     }
 
     setFilteredFunds(result);
   }, [searchTerm, selectedCategory, funds]);
 
-  const categories = ['all', ...new Set(funds.map(f => f.category))];
-
-  const formatNumber = (num) => {
-    if (num >= 100) return `₹${(num / 100).toFixed(0)} Cr`;
-    return num.toLocaleString('en-IN');
-  };
+  const categories = getAllCategories();
 
   return (
     <div style={{ background: 'var(--bg-page)', minHeight: '100vh', paddingTop: '80px' }}>
@@ -111,10 +110,10 @@ const FundDirectoryPage = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
             {filteredFunds.map(fund => (
               <div
-                key={fund.id}
+                key={fund.meta.id}
                 style={{
                   background: 'var(--secondary-olive)',
-                  border: '1px solid var(--border-medium)',
+                  border: '2px solid var(--border-medium)',
                   borderRadius: '12px',
                   padding: '40px',
                   display: 'grid',
@@ -127,41 +126,70 @@ const FundDirectoryPage = () => {
               >
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '16px', flexWrap: 'wrap' }}>
-                    <h2 className="heading-3">{fund.short_name}</h2>
+                    <h2 className="heading-3">{fund.meta.shortName}</h2>
                     <span className="caption" style={{
                       padding: '4px 12px',
                       background: 'rgba(217, 251, 6, 0.1)',
                       borderRadius: '4px',
                       color: 'var(--brand-primary)'
                     }}>
-                      {fund.category}
+                      {fund.meta.category}
                     </span>
                   </div>
 
                   <p className="body-small" style={{ marginBottom: '8px', fontWeight: 600, textTransform: 'uppercase', fontSize: '0.875rem', letterSpacing: '0.05em' }}>
-                    {fund.tagline}
+                    {fund.meta.tagline}
                   </p>
 
-                  <p className="body-medium" style={{ marginBottom: '24px', lineHeight: '1.6' }}>
-                    {fund.description}
+                  <p className="body-medium" style={{ marginBottom: '16px', lineHeight: '1.6' }}>
+                    Managed by {fund.meta.managedBy}
                   </p>
+
+                  {/* Beneficiary Types */}
+                  {fund.beneficiaryTypes && fund.beneficiaryTypes.length > 0 && (
+                    <div style={{ marginBottom: '24px' }}>
+                      <div className="caption" style={{ marginBottom: '8px', color: 'var(--brand-primary)' }}>
+                        SERVES
+                      </div>
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                        {fund.beneficiaryTypes.slice(0, 4).map((type, idx) => (
+                          <span
+                            key={idx}
+                            style={{
+                              padding: '4px 12px',
+                              background: 'var(--bg-page)',
+                              border: '1px solid var(--border-medium)',
+                              borderRadius: '16px',
+                              fontSize: '0.75rem',
+                              fontWeight: 500
+                            }}
+                          >
+                            {type}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
 
                   <div style={{ display: 'flex', gap: '32px', flexWrap: 'wrap' }}>
                     <div>
                       <div className="heading-6" style={{ marginBottom: '4px' }}>
-                        {formatNumber(fund.impact_stats.total_disbursed || fund.impact_stats.total_corpus || 0)}
+                        {fund.impact.totalDisbursed ? formatCrores(fund.impact.totalDisbursed) : 
+                         fund.impact.totalCorpus ? formatCrores(fund.impact.totalCorpus) : '—'}
                       </div>
-                      <div className="caption">Disbursed/Corpus</div>
+                      <div className="caption">
+                        {fund.impact.fiscalYear ? `Disbursed (FY ${fund.impact.fiscalYear})` : 'Total Corpus'}
+                      </div>
                     </div>
                     <div>
                       <div className="heading-6" style={{ marginBottom: '4px' }}>
-                        {(fund.impact_stats.beneficiaries_supported || 0).toLocaleString('en-IN')}
+                        {formatIndianNumber(fund.impact.beneficiariesSupported || 0)}
                       </div>
                       <div className="caption">Beneficiaries</div>
                     </div>
                     <div>
                       <div className="heading-6" style={{ marginBottom: '4px' }}>
-                        {fund.established_year}
+                        {fund.meta.establishedYear}
                       </div>
                       <div className="caption">Established</div>
                     </div>
@@ -169,10 +197,10 @@ const FundDirectoryPage = () => {
                 </div>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', minWidth: '180px' }}>
-                  <button onClick={() => navigate(`/funds/${fund.slug}`)} className="btn-primary">
+                  <button onClick={() => navigate(`/funds/${fund.meta.slug}`)} className="btn-primary">
                     View Details
                   </button>
-                  <a href={fund.official_url} target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', textDecoration: 'none' }}>
+                  <a href={fund.meta.officialUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', textDecoration: 'none' }}>
                     Official Site
                     <ExternalLink size={16} />
                   </a>

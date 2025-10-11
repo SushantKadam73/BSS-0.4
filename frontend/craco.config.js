@@ -43,4 +43,17 @@ module.exports = {
       return webpackConfig;
     },
   },
+  devServer: (devServerConfig) => {
+    // Fix for webpack-dev-server deprecation warnings
+    // Use setupMiddlewares instead of onBeforeSetupMiddleware and onAfterSetupMiddleware
+    return {
+      ...devServerConfig,
+      onBeforeSetupMiddleware: undefined,
+      onAfterSetupMiddleware: undefined,
+      setupMiddlewares: (middlewares, devServer) => {
+        // Custom middleware logic can go here if needed
+        return middlewares;
+      },
+    };
+  },
 };

@@ -1,0 +1,397 @@
+{
+  "fund_name": "Armed Forces Flag Day Fund (AFFDF)",
+  "slug": "armed-forces-flag-day-fund",
+  "category": "armed-forces-fund",
+  "official_url": "https://affdf.gov.in",
+  "tags": [
+    "fund",
+    "india",
+    "armed forces",
+    "veterans",
+    "welfare"
+  ],
+  "data_quality": "B",
+  "details": {
+    "identity_and_origin": {
+      "official_names_and_aliases": "The fund is officially known as the Armed Forces Flag Day Fund (AFFDF), also referred to as the \"Flag Day Fund\" in various contexts. The fund was historically known by different names before its consolidation in 1993.",
+      "date_of_establishment_and_legal_basis": "The tradition of Armed Forces Flag Day was established on December 7, 1949. The current consolidated Armed Forces Flag Day Fund (AFFDF) was formally established through Government of India, Ministry of Defence Notification No. SRO-7E dated April 13, 1993, which amalgamated four separate welfare funds.",
+      "founders_and_inaugural_details": "The original Flag Day concept was proposed by the Defence Minister's Committee in 1949. The first Armed Forces Flag Day was observed on December 7, 1949.",
+      "governing_body_and_structure": {
+        "managing_committee": {
+          "chairman": "Hon'ble Raksha Mantri (Defence Minister)",
+          "vice_chairman": "Hon'ble Raksha Rajya Mantri (Minister of State for Defence)",
+          "members": [
+            "Three Service Chiefs",
+            "Defence Secretary",
+            "Secretary of Ex-Servicemen Welfare/MoD",
+            "Other senior Central government officials"
+          ]
+        },
+        "operational_body": "The Kendriya Sainik Board (KSB) serves as the apex administrative body under the Department of Ex-Servicemen Welfare (DESW), Ministry of Defence. The Secretary KSB heads the Secretariat.",
+        "network": "A nationwide network of 34 Rajya Sainik Boards (RSBs) and 413 Zila Sainik Boards (ZSBs)."
+      },
+      "sources": [
+        "PIB Press Release",
+        "Government Notifications",
+        "KSB Official Documents"
+      ]
+    },
+    "purpose_and_beneficiaries": {
+      "primary_objectives": "To assist Veterans, Widows and their dependents as well as institutions and organizations created for rehabilitation of paraplegic soldiers. It is the primary financial source for various welfare schemes.",
+      "beneficiary_categories": [
+        "Ex-Servicemen (ESM): Veterans from Army, Navy, and Air Force, particularly non-pensioner ex-servicemen up to Havildar rank.",
+        "War Widows (Veer Naris): Spouses of deceased military personnel.",
+        "Dependents: Children and family members of serving personnel, veterans, and martyrs.",
+        "Disabled Personnel: War-disabled soldiers and those injured during service.",
+        "Institutions: Organizations involved in rehabilitation of paraplegic soldiers and veteran welfare."
+      ],
+      "types_of_relief_and_support": [
+        "Rehabilitation of Battle Casualties",
+        "Resettlement and Welfare of Ex-Servicemen",
+        "Welfare of Serving Personnel and Families",
+        "Education Support",
+        "Medical Assistance",
+        "Marriage and Social Support",
+        "Institutional Support"
+      ],
+      "sources": [
+        "India.gov.in",
+        "KSB Documentation",
+        "Lok Sabha Parliamentary Records"
+      ]
+    },
+    "legal_and_governance": {
+      "legal_status_and_foundation": "Operates as a Government-administered fund under the Ministry of Defence. Its legal foundation is the Government of India, Ministry of Defence Notification No. SRO-7E dated April 13, 1993.",
+      "constituent_funds_amalgamated_1993": [
+        "Amalgamated Special Fund for War Bereaved, War Disabled and other ex-Servicemen/Serving Personnel",
+        "Flag Day Fund",
+        "St. Dunstan's (India) and Kendriya Sainik Board Fund",
+        "Indian Gorkha Ex-Servicemen's Welfare Fund"
+      ],
+      "administrative_framework": "Operates under the administrative control of the Ministry of Defence through the Department of Ex-Servicemen Welfare (DESW). The Kendriya Sainik Board (KSB) is the implementing agency.",
+      "governance_structure": [
+        {
+          "level": "Central",
+          "body": "Managing Committee chaired by Raksha Mantri"
+        },
+        {
+          "level": "State",
+          "body": "State Managing Committees chaired by respective Governors/Lieutenant Governors"
+        },
+        {
+          "level": "Operational",
+          "body": "KSB secretariat with 34 RSBs and 413 ZSBs"
+        }
+      ],
+      "audit_and_transparency": "As a government fund, the AFFDF is subject to standard government audit procedures. Financial management follows established government protocols for welfare fund administration.",
+      "sources": [
+        "Government Notifications",
+        "Telangana Sainik Board",
+        "Gujarat ESM Documentation"
+      ]
+    },
+    "financials": {
+      "sources_of_funding": [
+        "Public Donations: Collected during the annual Flag Day drive on December 7th.",
+        "Corporate Social Responsibility (CSR): Contributions from companies.",
+        "Year-round Contributions: Received via online platforms, bank transfers, and collection drives."
+      ],
+      "financial_scale_and_performance": [
+        {
+          "year": "FY 2019-20",
+          "metric": "Collections",
+          "value": "exceeded ₹47 crore"
+        },
+        {
+          "year": "FY 2020-21",
+          "metric": "Disbursement",
+          "value": "approx. ₹133 crore to around 38,000 beneficiaries"
+        },
+        {
+          "year": "FY 2021-22",
+          "metric": "Collections",
+          "value": "over ₹35 crore"
+        }
+      ],
+      "tax_treatment_and_incentives": "Contributions are exempt from Income Tax under Section 80G(5)(vi) of the Income Tax Act, 1961. Source materials show variation between 50% and 100% exemption.",
+      "recent_major_corporate_contributions": [
+        {
+          "company": "REC Limited",
+          "year": 2024,
+          "amount": "₹15 crores",
+          "purpose": "Education of 12,500 children of ex-servicemen"
+        }
+      ],
+      "financial_relationship_with_rmewf": "AFFDF is the primary funding source for the Raksha Mantri Ex-servicemen Welfare Fund (RMEWF), creating a two-tiered financial pipeline where AFFDF collects funds and RMEWF disburses them through structured welfare schemes.",
+      "sources": [
+        "PIB Press Releases",
+        "Economic Times",
+        "Parliament Records"
+      ]
+    },
+    "major_events_and_publicity": {
+      "historical_milestones": [
+        {
+          "year": 1949,
+          "event": "First Armed Forces Flag Day observed on December 7th"
+        },
+        {
+          "year": 1993,
+          "event": "Major administrative reform with amalgamation of multiple funds into single AFFDF"
+        },
+        {
+          "year": 2019,
+          "event": "Launch of digital donation platforms and enhanced online presence"
+        },
+        {
+          "year": 2022,
+          "event": "Increased focus on corporate partnerships and CSR contributions"
+        },
+        {
+          "year": 2024,
+          "event": "Record corporate contribution of ₹15 crores from REC Limited"
+        }
+      ],
+      "annual_pr_campaigns_and_events": [
+        "Flag Distribution Drives: Token flags and car stickers in service colors are distributed nationwide.",
+        "Media Campaigns: Extensive coverage through electronic and print media.",
+        "Celebrity Endorsements: High-profile personalities participate in fundraising appeals.",
+        "Institutional Participation: NCC cadets, students, and citizens participate in collection drives."
+      ],
+      "government_appeals_and_messaging": "Regular appeals are issued by senior government officials, including the Defence Minister, urging citizens to contribute. The Ministry of Home Affairs encourages voluntary contributions from government employees.",
+      "digital_and_modern_outreach": {
+        "official_website": "affdf.gov.in",
+        "banking_partnerships": "Collaboration with PNB, ICICI, SBI for easy donations.",
+        "payment_methods": "UPI and QR codes for instant donations."
+      },
+      "criticism_and_controversies": "Occasional concerns about transparency and fund utilization efficiency, typical of large-scale government welfare programs.",
+      "sources": [
+        "PIB Press Releases",
+        "Ministry Communications",
+        "Media Reports"
+      ]
+    },
+    "operations_and_distribution": {
+      "fund_disbursement_mechanism": {
+        "operational_workflow": [
+          "Collection Phase: Funds consolidated at the central level under KSB.",
+          "Processing Phase: Applications verified through Zila Sainik Boards (ZSBs).",
+          "Approval Phase: Cases forwarded to Rajya Sainik Boards (RSBs) and KSB for approval.",
+          "Disbursement Phase: Approved funds disbursed directly to beneficiaries via bank transfers."
+        ],
+        "distribution_network": {
+          "central_level": "Kendriya Sainik Board (KSB)",
+          "state_level": "34 Rajya Sainik Boards (RSBs)",
+          "district_level": "413 Zila Sainik Boards (ZSBs)"
+        }
+      },
+      "major_grant_categories_2024": [
+        {
+          "grant_name": "Penury Grant",
+          "amount": "₹4,000 per month (lifetime)",
+          "eligibility": "Non-pensioner ESM over 65 years, up to Havildar rank."
+        },
+        {
+          "grant_name": "Education Grant",
+          "amount": "₹1,000 per month for up to two children",
+          "eligibility": "Education up to graduation."
+        },
+        {
+          "grant_name": "Daughter's Marriage Grant",
+          "amount": "₹50,000 one-time for up to two daughters"
+        },
+        {
+          "grant_name": "Medical Treatment Grant",
+          "amount": "Up to ₹50,000 annually"
+        },
+        {
+          "grant_name": "Serious Diseases Grant",
+          "amount": "Up to ₹1.50 lakh for specified conditions"
+        },
+        {
+          "grant_name": "Disabled Children Grant",
+          "amount": "₹3,000 per month"
+        },
+        {
+          "grant_name": "Vocational Training Grant",
+          "amount": "₹50,000 one-time for widow vocational training"
+        }
+      ],
+      "processing_timelines": "Aims to process applications within 30-60 days through the multi-tier verification system.",
+      "performance_metrics_disbursement_via_rmewf": [
+        {
+          "year": "FY 2023-24",
+          "amount_disbursed": "₹366.54 crore",
+          "beneficiaries": 172133
+        },
+        {
+          "year": "FY 2022-23",
+          "amount_disbursed": "₹248.17 crore",
+          "beneficiaries": 98615
+        },
+        {
+          "year": "FY 2021-22",
+          "amount_disbursed": "₹395.69 crore",
+          "beneficiaries": 182728
+        }
+      ],
+      "sources": [
+        "Lok Sabha Parliamentary Records",
+        "KSB Documentation"
+      ]
+    },
+    "money_flows_and_donation_channels": {
+      "primary_donation_channels": [
+        "Official Website: affdf.gov.in",
+        "Bank Integration with major banking portals."
+      ],
+      "banking_partners_and_account_details": [
+        {
+          "bank": "Punjab National Bank (PNB)",
+          "account_name": "Armed Forces Flag Day Fund",
+          "account_number": "3083000100179875",
+          "ifsc_code": "PUNB0308300"
+        },
+        {
+          "bank": "ICICI Bank",
+          "account_name": "Armed Forces Flag Day Fund",
+          "account_number": "182401001380",
+          "ifsc_code": "ICIC0001824"
+        },
+        {
+          "bank": "State Bank of India (SBI)",
+          "account_name": "Armed Forces Flag Day Fund",
+          "account_number": "40601079720",
+          "ifsc_code": "SBIN0000691",
+          "swift_code": "SBININBB104"
+        }
+      ],
+      "alternative_payment_methods": [
+        "Cheque/Demand Draft",
+        "RTGS/NEFT",
+        "UPI Payments",
+        "QR Code"
+      ],
+      "tax_exemption_framework": "Qualify for tax benefits under Section 80G(5)(vi) of the Income Tax Act, 1961. Exemption extent varies in sources (50% or 100%).",
+      "historical_donation_trends": [
+        {
+          "year": "FY 2019-20",
+          "metric": "Collections",
+          "value": "exceeded ₹47 crore"
+        },
+        {
+          "year": "FY 2021-22",
+          "metric": "Collections",
+          "value": "over ₹35 crore"
+        },
+        {
+          "year": "FY 2020-21",
+          "metric": "Disbursement",
+          "value": "₹133 crore to ~38,000 beneficiaries"
+        }
+      ],
+      "international_contributions": "Accepts contributions from NRIs, PIOs, and overseas citizens through Indian embassies.",
+      "contact_information_for_donations": {
+        "postal_address": "Secretary, Kendriya Sainik Board, West Block-IV, R.K. Puram, New Delhi-110066",
+        "email": [
+          "jdaccounts-ksb@desw.gov.in",
+          "jdacctksb@gmail.com"
+        ],
+        "phone": [
+          "+91-11-26192360",
+          "+91-11-26192361"
+        ],
+        "whatsapp": "8800462175"
+      },
+      "sources": [
+        "Banking Documentation",
+        "Embassy Guidelines",
+        "Government Communications"
+      ]
+    },
+    "beneficiaries_and_usage": {
+      "primary_beneficiary_categories": {
+        "ex_servicemen_esm_and_veterans": [
+          "Non-pensioner Ex-servicemen",
+          "Personnel up to Havildar rank and equivalents",
+          "Veterans over 65 years"
+        ],
+        "war_widows_and_families": [
+          "Veer Naris (Widows of personnel killed in action)",
+          "Dependents of deceased military personnel",
+          "Orphans"
+        ],
+        "disabled_and_injured_personnel": [
+          "Battle Casualties",
+          "Personnel with service-related disabilities"
+        ]
+      },
+      "institutional_beneficiaries": [
+        "Paraplegic Rehabilitation Centers: Kirkee (₹1.20 crore annually) and Mohali (₹10 lakh annually)",
+        "36 War Memorial Hostels: ₹1,350 per month per beneficiary",
+        "Cheshire Homes: ₹15,000 per annum per inmate for Lucknow, Delhi & Dehradun centers",
+        "All India Gorkha Ex-servicemen Welfare Association: ₹12 lakh per annum"
+      ],
+      "sub_schemes_and_programs": {
+        "raksha_mantri_ex_servicemen_welfare_fund_rmewf": {
+          "description": "Primary distribution vehicle for AFFDF funds.",
+          "monthly_recurring_grants": [
+            {
+              "name": "Penury Grant",
+              "amount": "₹4,000/month"
+            },
+            {
+              "name": "Education Grant",
+              "amount": "₹1,000/month"
+            },
+            {
+              "name": "Disabled Children Grant",
+              "amount": "₹3,000/month"
+            },
+            {
+              "name": "Orphan Grant",
+              "amount": "₹3,000/month"
+            }
+          ],
+          "one_time_grants": [
+            {
+              "name": "Daughter's Marriage Grant",
+              "amount": "₹50,000"
+            },
+            {
+              "name": "Widow Remarriage Grant",
+              "amount": "₹50,000"
+            },
+            {
+              "name": "Vocational Training Grant",
+              "amount": "₹50,000"
+            },
+            {
+              "name": "Medical Treatment Grant",
+              "amount": "Up to ₹50,000 annually"
+            },
+            {
+              "name": "Serious Diseases Grant",
+              "amount": "Up to ₹1.50 lakh"
+            }
+          ]
+        },
+        "prime_ministers_scholarship_scheme_pmss": {
+          "scholarships": "5,500 merit-based scholarships",
+          "amount_boys": "₹2,500 per month",
+          "amount_girls": "₹3,000 per month",
+          "scope": "Professional courses"
+        }
+      },
+      "additional_support_programs": [
+        "Medical College Reservations: 42 MBBS seats and 3 BDS seats reserved.",
+        "Rail Travel Concession for war widows.",
+        "Home Loan Subsidy: Up to ₹1 lakh interest subsidy."
+      ],
+      "sources": [
+        "Lok Sabha Parliamentary Records",
+        "KSB Official Documentation"
+      ]
+    }
+  }
+}

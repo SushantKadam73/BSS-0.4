@@ -121,11 +121,41 @@ const FeaturedFunds = ({ funds }) => {
                     {fund.tagline}
                   </p>
                   <p className="body-medium" style={{
-                    marginBottom: '32px',
+                    marginBottom: '16px',
                     lineHeight: '1.6'
                   }}>
-                    {fund.description}
+                    Managed by {fund.managed_by} • Established {fund.established_year}
                   </p>
+
+                  {/* Beneficiary Types */}
+                  <div style={{
+                    marginBottom: '32px'
+                  }}>
+                    <div className="caption" style={{ marginBottom: '8px', color: 'var(--brand-primary)' }}>
+                      BENEFICIARIES
+                    </div>
+                    <div style={{
+                      display: 'flex',
+                      flexWrap: 'wrap',
+                      gap: '8px'
+                    }}>
+                      {fund.beneficiary_types?.slice(0, 3).map((type, idx) => (
+                        <span
+                          key={idx}
+                          style={{
+                            padding: '4px 12px',
+                            background: 'var(--bg-page)',
+                            border: '1px solid var(--border-medium)',
+                            borderRadius: '16px',
+                            fontSize: '0.75rem',
+                            fontWeight: 500
+                          }}
+                        >
+                          {type}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
 
                   {/* Stats */}
                   <div style={{
@@ -139,13 +169,15 @@ const FeaturedFunds = ({ funds }) => {
                   }}>
                     <div>
                       <div className="heading-5" style={{ marginBottom: '4px' }}>
-                        {formatNumber(fund.impact_stats.total_disbursed || fund.impact_stats.total_corpus || 0)}
+                        {formatNumber(fund.impact_stats?.total_disbursed || fund.impact_stats?.total_corpus || 0)}
                       </div>
-                      <div className="caption">Disbursed</div>
+                      <div className="caption">
+                        {fund.impact_stats?.fiscal_year ? `Disbursed (FY ${fund.impact_stats.fiscal_year})` : 'Total Corpus'}
+                      </div>
                     </div>
                     <div>
                       <div className="heading-5" style={{ marginBottom: '4px' }}>
-                        {(fund.impact_stats.beneficiaries_supported || 0).toLocaleString('en-IN')}
+                        {(fund.impact_stats?.beneficiaries_supported || 0).toLocaleString('en-IN')}
                       </div>
                       <div className="caption">Beneficiaries</div>
                     </div>
