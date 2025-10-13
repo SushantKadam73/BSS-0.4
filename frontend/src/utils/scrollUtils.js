@@ -36,6 +36,25 @@ export const scrollToSection = (elementId, offset = 100, smooth = true) => {
 };
 
 /**
+ * Scroll a specific container to a section within it
+ * @param {String} containerId - ID of the scroll container
+ * @param {String} elementId - ID of the element to scroll to
+ * @param {Number} offset - Offset from container top in pixels
+ * @param {Boolean} smooth - Use smooth scroll (default: true)
+ */
+export const scrollContainerToSection = (containerId, elementId, offset = 16, smooth = true) => {
+  const container = document.getElementById(containerId);
+  const element = document.getElementById(elementId);
+  if (!container || !element) {
+    console.warn(`Container "${containerId}" or element "${elementId}" not found`);
+    return;
+    }
+  const containerTop = container.getBoundingClientRect().top + container.scrollTop;
+  const targetTop = element.offsetTop - container.offsetTop - offset;
+  container.scrollTo({ top: targetTop, behavior: smooth ? 'smooth' : 'auto' });
+};
+
+/**
  * Scroll to element with selector
  * @param {String} selector - CSS selector
  * @param {Number} offset - Offset from top in pixels (default: 100)

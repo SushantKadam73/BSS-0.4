@@ -1,8 +1,8 @@
 {
-  "total_corpus": 144838,
-  "annual_disbursements": 44351,
-  "beneficiaries_reached": 232400,
-  "scholarships_provided": 13994,
-  "medical_welfare_spend": 20000,
+  "total_corpus_crore": 1800,
+  "annual_disbursements_crore": 500,
+  "beneficiaries_reached": 200000,
+  "scholarships_provided": 60000,
+  "medical_welfare_crore": 200,
   "last_updated": "2025-01-15"
 }

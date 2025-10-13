@@ -17,7 +17,7 @@ const SectionNav = ({ sections, activeSection, onSectionChange }) => {
 
   const handleSectionClick = (sectionId) => {
     onSectionChange(sectionId);
-    scrollToSection(sectionId, 100);
+    scrollToSection(sectionId, 120);
   };
 
   // Mobile: Dropdown
@@ -114,14 +114,7 @@ const SectionNav = ({ sections, activeSection, onSectionChange }) => {
                 <span className="body-medium" style={{ flex: 1 }}>
                   {section.navLabel}
                 </span>
-                {section.priority === 'high' && (
-                  <div style={{
-                    width: '6px',
-                    height: '6px',
-                    borderRadius: '50%',
-                    background: 'var(--brand-primary)'
-                  }} />
-                )}
+                {/* priority dot removed for consistency */}
               </button>
             </li>
           );

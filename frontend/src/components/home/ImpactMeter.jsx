@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { TrendingUp, Users, GraduationCap, Heart } from 'lucide-react';
+import { formatCrores } from '../../utils/formatters';
 
 const ImpactMeter = ({ stats }) => {
   const [animated, setAnimated] = useState(false);
@@ -11,21 +12,11 @@ const ImpactMeter = ({ stats }) => {
 
   if (!stats) return null;
 
-  const formatNumber = (num) => {
-    if (num >= 100000) {
-      return `₹${(num / 100000).toFixed(2)} Cr`;
-    } else if (num >= 100) {
-      return `₹${(num / 100).toFixed(0)} Cr`;
-    } else {
-      return num.toLocaleString('en-IN');
-    }
-  };
-
   const metrics = [
     {
       icon: TrendingUp,
       label: 'Total Corpus',
-      value: formatNumber(stats.total_corpus || 0),
+      value: formatCrores(stats.total_corpus_crore ?? 0),
       description: 'Funds managed across all schemes'
     },
     {
@@ -43,7 +34,7 @@ const ImpactMeter = ({ stats }) => {
     {
       icon: Heart,
       label: 'Annual Disbursements',
-      value: formatNumber(stats.annual_disbursements || 0),
+      value: formatCrores(stats.annual_disbursements_crore ?? 0),
       description: 'Direct support to families'
     }
   ];

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { Search, Filter, ExternalLink } from 'lucide-react';
 
 // Import fund data from new structure
@@ -12,6 +12,14 @@ const FundDirectoryPage = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
   const navigate = useNavigate();
+  const { search } = useLocation();
+
+  // Read category from query string
+  useEffect(() => {
+    const params = new URLSearchParams(search);
+    const cat = params.get('category');
+    if (cat) setSelectedCategory(cat);
+  }, [search]);
 
   useEffect(() => {
     let result = funds;

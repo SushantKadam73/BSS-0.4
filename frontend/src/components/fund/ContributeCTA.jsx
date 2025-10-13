@@ -2,11 +2,54 @@ import React from 'react';
 import { ExternalLink, Building2, Shield, TrendingUp, FileCheck } from 'lucide-react';
 import { scrollToSection } from '../../utils/scrollUtils';
 
-const ContributeCTA = ({ officialUrl, fundName, fundSlug }) => {
+const ContributeCTA = ({ officialUrl, fundName, fundSlug, variant = 'full' }) => {
   
   const handleViewBankDetails = () => {
     scrollToSection('banking', 100);
   };
+
+  if (variant === 'sidebar') {
+    return (
+      <aside style={{
+        background: 'var(--secondary-olive)',
+        border: '2px solid var(--border-medium)',
+        borderRadius: '12px',
+        padding: '20px',
+        maxWidth: '100%'
+      }}>
+        <div className="caption" style={{ marginBottom: '8px', color: 'var(--brand-primary)' }}>
+          DONATE
+        </div>
+        <h3 className="heading-4" style={{ marginBottom: '12px' }}>
+          Support {fundName}
+        </h3>
+        <p className="body-small" style={{ marginBottom: '16px', lineHeight: 1.6 }}>
+          Contribute securely via the official portal or see verified bank details below.
+        </p>
+
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+          <a
+            href={officialUrl || '#'}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+            style={{ width: '100%' }}
+          >
+            Official Portal <ExternalLink size={16} style={{ marginLeft: 8 }} />
+          </a>
+          <button onClick={handleViewBankDetails} className="btn-secondary" style={{ width: '100%' }}>
+            Bank Details <Building2 size={16} style={{ marginLeft: 8 }} />
+          </button>
+        </div>
+
+        <div style={{ marginTop: '16px', borderTop: '1px solid var(--border-medium)', paddingTop: '12px' }}>
+          <div className="caption" style={{ color: 'var(--text-secondary)' }}>
+            We never handle donations; you pay the fund directly.
+          </div>
+        </div>
+      </aside>
+    );
+  }
 
   return (
     <section style={{

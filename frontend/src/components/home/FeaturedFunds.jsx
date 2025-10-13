@@ -1,6 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ExternalLink, ArrowRight } from 'lucide-react';
+import { formatCrores } from '../../utils/formatters';
 
 const FeaturedFunds = ({ funds }) => {
   const navigate = useNavigate();
@@ -54,7 +55,7 @@ const FeaturedFunds = ({ funds }) => {
         }}>
           {funds.map((fund) => (
             <div
-              key={fund.id}
+              key={fund.meta?.id || fund.id}
               style={{
                 background: 'var(--secondary-olive)',
                 border: '1px solid var(--border-medium)',
@@ -74,15 +75,17 @@ const FeaturedFunds = ({ funds }) => {
                 overflow: 'hidden',
                 minHeight: '500px'
               }}>
-                <img
-                  src={fund.featured_image}
-                  alt={fund.name}
-                  style={{
-                    width: '100%',
-                    height: '100%',
-                    objectFit: 'cover'
-                  }}
-                />
+                {fund.meta?.featuredImage && (
+                  <img
+                    src={fund.meta.featuredImage}
+                    alt={fund.meta.name}
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover'
+                    }}
+                  />
+                )}
                 <div style={{
                   position: 'absolute',
                   bottom: 0,
@@ -92,7 +95,7 @@ const FeaturedFunds = ({ funds }) => {
                   padding: '40px 32px 32px'
                 }}>
                   <span className="caption" style={{ color: 'var(--brand-primary)' }}>
-                    {fund.category}
+                    {fund.meta?.category || fund.category}
                   </span>
                 </div>
               </div>
@@ -109,7 +112,7 @@ const FeaturedFunds = ({ funds }) => {
                     marginBottom: '12px',
                     lineHeight: '1.2'
                   }}>
-                    {fund.short_name}
+                    {fund.meta?.shortName || fund.short_name}
                   </h3>
                   <p className="body-small" style={{
                     marginBottom: '8px',
@@ -118,13 +121,13 @@ const FeaturedFunds = ({ funds }) => {
                     textTransform: 'uppercase',
                     letterSpacing: '0.05em'
                   }}>
-                    {fund.tagline}
+                    {fund.meta?.tagline || fund.tagline}
                   </p>
                   <p className="body-medium" style={{
                     marginBottom: '16px',
                     lineHeight: '1.6'
                   }}>
-                    Managed by {fund.managed_by} • Established {fund.established_year}
+                    Managed by {fund.meta?.managedBy || fund.managed_by} • Established {fund.meta?.establishedYear || fund.established_year}
                   </p>
 
                   {/* Beneficiary Types */}
@@ -139,7 +142,7 @@ const FeaturedFunds = ({ funds }) => {
                       flexWrap: 'wrap',
                       gap: '8px'
                     }}>
-                      {fund.beneficiary_types?.slice(0, 3).map((type, idx) => (
+                      {(fund.beneficiaryTypes || fund.beneficiary_types || []).slice(0, 3).map((type, idx) => (
                         <span
                           key={idx}
                           style={{
@@ -169,15 +172,15 @@ const FeaturedFunds = ({ funds }) => {
                   }}>
                     <div>
                       <div className="heading-5" style={{ marginBottom: '4px' }}>
-                        {formatNumber(fund.impact_stats?.total_disbursed || fund.impact_stats?.total_corpus || 0)}
+                        {formatCrores((fund.impact?.totalDisbursed ?? fund.impact?.totalCorpus ?? 0))}
                       </div>
                       <div className="caption">
-                        {fund.impact_stats?.fiscal_year ? `Disbursed (FY ${fund.impact_stats.fiscal_year})` : 'Total Corpus'}
+                        {fund.impact?.fiscalYear ? `Disbursed (FY ${fund.impact.fiscalYear})` : (fund.impact?.totalCorpus ? 'Total Corpus' : 'Total Disbursed')}
                       </div>
                     </div>
                     <div>
                       <div className="heading-5" style={{ marginBottom: '4px' }}>
-                        {(fund.impact_stats?.beneficiaries_supported || 0).toLocaleString('en-IN')}
+                        {(fund.impact?.beneficiariesSupported || 0).toLocaleString('en-IN')}
                       </div>
                       <div className="caption">Beneficiaries</div>
                     </div>
@@ -191,14 +194,14 @@ const FeaturedFunds = ({ funds }) => {
                   flexWrap: 'wrap'
                 }}>
                   <button
-                    onClick={() => navigate(`/funds/${fund.slug}`)}
+                    onClick={() => navigate(`/funds/${fund.meta?.slug || fund.slug}`)}
                     className="btn-primary"
                     style={{ flex: 1, minWidth: '140px' }}
                   >
                     Learn More
                   </button>
                   <a
-                    href={fund.official_url}
+                    href={fund.meta?.officialUrl || fund.official_url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-secondary"

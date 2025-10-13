@@ -48,44 +48,36 @@ const AboutPage = () => {
       {/* Mission & Vision */}
       <section style={{ padding: '120px 40px', background: 'var(--secondary-olive)' }}>
         <div className="container-custom" style={{ maxWidth: '87.5rem', margin: '0 auto' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'center' }}>
-            <div>
-              <div style={{
-                width: '64px',
-                height: '64px',
-                borderRadius: '50%',
-                background: 'rgba(217, 251, 6, 0.1)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                marginBottom: '24px'
-              }}>
-                <Target size={32} color="var(--brand-primary)" />
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'start' }}>
+            {[{
+              icon: Target,
+              title: 'Our Mission',
+              text: aboutContent.mission
+            }, {
+              icon: Eye,
+              title: 'Our Vision',
+              text: aboutContent.vision
+            }].map((item, idx) => (
+              <div key={idx} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '16px'
+                }}>
+                  <div style={{
+                    width: '64px', height: '64px', borderRadius: '50%',
+                    background: 'rgba(217, 251, 6, 0.1)',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center'
+                  }}>
+                    <item.icon size={32} color="var(--brand-primary)" />
+                  </div>
+                  <h2 className="heading-2" style={{ margin: 0 }}>{item.title}</h2>
+                </div>
+                <p className="body-medium" style={{ lineHeight: '1.7', margin: 0 }}>
+                  {item.text}
+                </p>
               </div>
-              <h2 className="heading-2" style={{ marginBottom: '24px' }}>Our Mission</h2>
-              <p className="body-medium" style={{ lineHeight: '1.7' }}>
-                {aboutContent.mission}
-              </p>
-            </div>
-
-            <div>
-              <div style={{
-                width: '64px',
-                height: '64px',
-                borderRadius: '50%',
-                background: 'rgba(217, 251, 6, 0.1)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                marginBottom: '24px'
-              }}>
-                <Eye size={32} color="var(--brand-primary)" />
-              </div>
-              <h2 className="heading-2" style={{ marginBottom: '24px' }}>Our Vision</h2>
-              <p className="body-medium" style={{ lineHeight: '1.7' }}>
-                {aboutContent.vision}
-              </p>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -138,8 +130,9 @@ const AboutPage = () => {
 
           <div style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-            gap: '32px'
+            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+            gap: '32px',
+            alignItems: 'stretch'
           }}>
             {aboutContent.values.map((value, index) => (
               <div
@@ -150,7 +143,8 @@ const AboutPage = () => {
                   borderRadius: '12px',
                   padding: '40px 32px',
                   textAlign: 'center',
-                  transition: 'all 0.3s ease'
+                  transition: 'all 0.3s ease',
+                  minHeight: '160px'
                 }}
                 className="hover-scale"
               >
@@ -248,10 +242,14 @@ const AboutPage = () => {
       </section>
 
       <style>{`
-        @media (max-width: 767px) {
-          section > div > div {
+        @media (max-width: 1024px) {
+          section > div > div[style*="grid-template-columns: 1fr 1fr"] {
             grid-template-columns: 1fr !important;
+            gap: 40px !important;
           }
+        }
+        @media (max-width: 767px) {
+          /* grids naturally stack with auto-fit */
         }
       `}</style>
     </div>

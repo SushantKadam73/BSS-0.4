@@ -45,7 +45,7 @@ const PickYourCause = ({ causes }) => {
             return (
               <div
                 key={cause.id}
-                onClick={() => navigate(`/causes/${cause.id}`)}
+                onClick={() => navigate('/funds')}
                 style={{
                   background: 'var(--bg-page)',
                   border: '1px solid var(--border-medium)',

@@ -32,14 +32,20 @@ const FundDetailPage = () => {
     );
   }
 
+  // Desired section order and removal of 'sources' from UI
+  const desiredOrder = ['overview', 'beneficiaries', 'financials', 'banking', 'history', 'media'];
+  const orderedSections = fund.sections
+    .filter(s => s.id !== 'sources')
+    .sort((a, b) => desiredOrder.indexOf(a.id) - desiredOrder.indexOf(b.id));
+
   return (
     <FundDetailLayout
       fund={fund}
-      leftNav={<SectionNav sections={fund.sections} />}
-      rightContent={
+      leftNav={<SectionNav sections={orderedSections} />}
+      centerContent={
         <>
-          {/* Render all sections dynamically */}
-          {fund.sections.map((section) => {
+          {/* Render all sections dynamically (ordered, sources removed) */}
+          {orderedSections.map((section) => {
             const SectionComponent = SECTION_COMPONENTS[section.component];
             
             if (!SectionComponent) {
@@ -57,17 +63,17 @@ const FundDetailPage = () => {
               </div>
             );
           })}
-
-          {/* Gratitude Section */}
+          {/* Gratitude Section at the end of center content */}
           <GratitudeSection data={fund.gratitude} />
-
-          {/* Ready to Contribute CTA */}
-          <ContributeCTA
-            officialUrl={fund.meta.officialUrl}
-            fundName={fund.meta.name}
-            fundSlug={fund.meta.slug}
-          />
         </>
+      }
+      rightPane={
+        <ContributeCTA
+          officialUrl={fund.meta.officialUrl}
+          fundName={fund.meta.name}
+          fundSlug={fund.meta.slug}
+          variant="sidebar"
+        />
       }
     />
   );

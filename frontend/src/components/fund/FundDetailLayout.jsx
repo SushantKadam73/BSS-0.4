@@ -1,17 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { ExternalLink } from 'lucide-react';
 
-const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
+const FundDetailLayout = ({ fund, leftNav, centerContent, rightPane }) => {
   const [activeSection, setActiveSection] = useState('overview');
 
-  // Track active section on scroll
+  // Track active section on window scroll (single scrollbar on page)
   useEffect(() => {
     const handleScroll = () => {
       if (!fund?.sections) return;
-      
       const sections = fund.sections.map(s => document.getElementById(s.id)).filter(Boolean);
       const scrollPosition = window.scrollY + 150; // Offset for header
-      
       for (let i = sections.length - 1; i >= 0; i--) {
         const section = sections[i];
         if (section.offsetTop <= scrollPosition) {
@@ -20,8 +18,8 @@ const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
         }
       }
     };
-
     window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, [fund]);
 
@@ -85,8 +83,10 @@ const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
             
             <h1 className="brand-display" style={{ 
               marginBottom: '24px',
-              fontSize: 'clamp(2.5rem, 6vw, 4.5rem)',
-              lineHeight: '1.1'
+              fontSize: 'clamp(2rem, 4.5vw, 3.5rem)',
+              lineHeight: '1.15',
+              wordBreak: 'keep-all',
+              hyphens: 'auto'
             }}>
               {fund.meta.name}
             </h1>
@@ -177,7 +177,7 @@ const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
         </section>
       )}
 
-      {/* 2-Pane Layout */}
+      {/* 3-Pane Layout */}
       <div className="fund-detail-layout">
         <div className="container-custom" style={{ maxWidth: '87.5rem', margin: '0 auto' }}>
           <div className="layout-grid">
@@ -186,10 +186,15 @@ const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
               {React.cloneElement(leftNav, { activeSection, onSectionChange: setActiveSection })}
             </aside>
 
-            {/* Right Content */}
-            <main className="right-content">
-              {rightContent}
+            {/* Center Scrollable Content */}
+            <main className="center-content" id="fund-scroll">
+              {centerContent}
             </main>
+
+            {/* Right Sticky Pane (Donate/CTA) */}
+            <aside className="right-pane">
+              {rightPane}
+            </aside>
           </div>
         </div>
       </div>
@@ -201,24 +206,25 @@ const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
         
         .layout-grid {
           display: grid;
-          grid-template-columns: 280px 1fr;
-          gap: 60px;
+          grid-template-columns: 300px minmax(0, 1fr) 340px;
+          gap: 24px;
           align-items: start;
         }
         
         .left-nav {
-          position: relative;
+          position: sticky;
+          top: 100px;
+          align-self: start;
         }
         
-        .right-content {
-          min-width: 0; /* Prevents overflow */
-        }
+        .center-content { min-width: 0; }
+        .right-pane { position: sticky; top: 100px; align-self: start; }
         
         /* Tablet */
         @media (max-width: 1199px) {
           .layout-grid {
-            grid-template-columns: 240px 1fr;
-            gap: 40px;
+            grid-template-columns: 240px 1fr 300px;
+            gap: 20px;
           }
         }
         
@@ -233,6 +239,7 @@ const FundDetailLayout = ({ fund, leftNav, rightContent }) => {
             position: static;
           }
           
+          .right-pane { position: static; }
           section {
             padding-left: 20px !important;
             padding-right: 20px !important;

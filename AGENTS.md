@@ -11,8 +11,8 @@
 
 ## Technical Stack
 - **Frontend**: React 19 with shadcn/ui components
-- **Backend**: FastAPI (Python) with JSON data storage
-- **Database**: None (JSON files)
+- **Backend**: None (backend removed; static frontend with code-embedded data modules)
+- **Database**: None (data in JS modules under `frontend/src/data/funds/*.js`)
 - **Design System**: Pixel Pushers inspired (Black #1a1c1b + Lime Green #d9fb06)
 - **Fonts**: PP Right Grotesk fallback (headlines), Inter (body text)
 
@@ -297,9 +297,15 @@ User-provided images for Phase 1:
 
 ### Code Standards:
 - TypeScript/JavaScript: ESLint compliance
-- Python: Ruff linting
-- API routes: Must have `/api` prefix
+- Pre-commit hooks: Husky + lint-staged enforcing Prettier and ESLint on staged files
 - Environment variables: Never hardcode URLs or keys
+
+### Pre-commit Hooks
+We use Husky and lint-staged to run code quality checks before each commit:
+- Prettier formatting
+- ESLint autofix
+
+Setup lives in `frontend/package.json` (lint-staged) and `frontend/.husky/pre-commit`.
 
 ### Testing Approach:
 - Backend testing first with `deep_testing_backend_v2`

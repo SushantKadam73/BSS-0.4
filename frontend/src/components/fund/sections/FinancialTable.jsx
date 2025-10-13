@@ -1,9 +1,8 @@
-import React, { useState } from 'react';
+import React from 'react';
 import * as LucideIcons from 'lucide-react';
 import { formatCrores, formatRupees, formatIndianNumber } from '../../../utils/formatters';
 
 const FinancialTable = ({ title, icon, data }) => {
-  const [activeTab, setActiveTab] = useState('disbursements');
   const IconComponent = icon ? LucideIcons[icon] : null;
   
   return (
@@ -37,77 +36,8 @@ const FinancialTable = ({ title, icon, data }) => {
           )}
         </div>
 
-        {/* Tabs */}
-        {(data.disbursements || data.collections || data.corpusGrowth) && (
-          <div style={{ 
-            display: 'flex', 
-            gap: '12px', 
-            marginBottom: '40px', 
-            justifyContent: 'center',
-            flexWrap: 'wrap'
-          }}>
-            {data.disbursements && (
-              <button
-                onClick={() => setActiveTab('disbursements')}
-                style={{
-                  padding: '12px 32px',
-                  borderRadius: '10rem',
-                  border: activeTab === 'disbursements' ? '2px solid var(--brand-primary)' : '2px solid var(--border-medium)',
-                  background: activeTab === 'disbursements' ? 'var(--brand-primary)' : 'var(--bg-page)',
-                  color: activeTab === 'disbursements' ? 'var(--bg-page)' : 'var(--text-primary)',
-                  cursor: 'pointer',
-                  transition: 'all 0.3s ease',
-                  fontWeight: 600,
-                  fontSize: '0.9rem',
-                  textTransform: 'uppercase'
-                }}
-              >
-                Disbursements
-              </button>
-            )}
-            {data.collections && (
-              <button
-                onClick={() => setActiveTab('collections')}
-                style={{
-                  padding: '12px 32px',
-                  borderRadius: '10rem',
-                  border: activeTab === 'collections' ? '2px solid var(--brand-primary)' : '2px solid var(--border-medium)',
-                  background: activeTab === 'collections' ? 'var(--brand-primary)' : 'var(--bg-page)',
-                  color: activeTab === 'collections' ? 'var(--bg-page)' : 'var(--text-primary)',
-                  cursor: 'pointer',
-                  transition: 'all 0.3s ease',
-                  fontWeight: 600,
-                  fontSize: '0.9rem',
-                  textTransform: 'uppercase'
-                }}
-              >
-                Collections
-              </button>
-            )}
-            {data.corpusGrowth && (
-              <button
-                onClick={() => setActiveTab('corpus')}
-                style={{
-                  padding: '12px 32px',
-                  borderRadius: '10rem',
-                  border: activeTab === 'corpus' ? '2px solid var(--brand-primary)' : '2px solid var(--border-medium)',
-                  background: activeTab === 'corpus' ? 'var(--brand-primary)' : 'var(--bg-page)',
-                  color: activeTab === 'corpus' ? 'var(--bg-page)' : 'var(--text-primary)',
-                  cursor: 'pointer',
-                  transition: 'all 0.3s ease',
-                  fontWeight: 600,
-                  fontSize: '0.9rem',
-                  textTransform: 'uppercase'
-                }}
-              >
-                Corpus Growth
-              </button>
-            )}
-          </div>
-        )}
-
-        {/* Disbursements Table */}
-        {activeTab === 'disbursements' && data.disbursements && (
+        {/* Disbursements Table (always visible) */}
+        {data.disbursements && (
           <div style={{ 
             background: 'var(--bg-page)', 
             border: '2px solid var(--border-medium)', 
@@ -198,8 +128,8 @@ const FinancialTable = ({ title, icon, data }) => {
           </div>
         )}
 
-        {/* Collections Table */}
-        {activeTab === 'collections' && data.collections && (
+        {/* Collections Table (always visible) */}
+        {data.collections && (
           <div style={{ 
             background: 'var(--bg-page)', 
             border: '2px solid var(--border-medium)', 
@@ -246,8 +176,8 @@ const FinancialTable = ({ title, icon, data }) => {
           </div>
         )}
 
-        {/* Corpus Growth Table */}
-        {activeTab === 'corpus' && data.corpusGrowth && (
+        {/* Corpus Growth Table (always visible if provided) */}
+        {data.corpusGrowth && (
           <div style={{ 
             background: 'var(--bg-page)', 
             border: '2px solid var(--border-medium)', 

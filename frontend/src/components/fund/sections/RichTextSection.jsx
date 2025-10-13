@@ -77,8 +77,9 @@ const RichTextSection = ({ title, icon, data }) => {
         <div 
           className="rich-text-content"
           style={{
-            maxWidth: '900px',
-            margin: '0 auto'
+            maxWidth: 'unset',
+            width: '100%',
+            margin: 0
           }}
         >
           <ReactMarkdown
@@ -90,12 +91,12 @@ const RichTextSection = ({ title, icon, data }) => {
               h4: ({node, ...props}) => <h4 className="heading-5" style={{ marginTop: '24px', marginBottom: '12px' }} {...props} />,
               
               // Paragraphs
-              p: ({node, ...props}) => <p className="body-medium" style={{ marginBottom: '20px', lineHeight: '1.8' }} {...props} />,
+              p: ({node, ...props}) => <p className="body-medium" style={{ marginBottom: '18px', lineHeight: '1.75', fontSize: '1.05rem' }} {...props} />,
               
               // Lists
               ul: ({node, ...props}) => <ul style={{ marginBottom: '20px', paddingLeft: '24px', listStyle: 'disc' }} {...props} />,
               ol: ({node, ...props}) => <ol style={{ marginBottom: '20px', paddingLeft: '24px' }} {...props} />,
-              li: ({node, ...props}) => <li className="body-medium" style={{ marginBottom: '12px', lineHeight: '1.7' }} {...props} />,
+              li: ({node, ...props}) => <li className="body-medium" style={{ marginBottom: '10px', lineHeight: '1.7', fontSize: '1.05rem' }} {...props} />, 
               
               // Strong/Bold
               strong: ({node, ...props}) => <strong style={{ color: 'var(--brand-primary)', fontWeight: 700 }} {...props} />,
@@ -165,8 +166,6 @@ const RichTextSection = ({ title, icon, data }) => {
                     border: `2px solid ${borderColors[highlight.type] || borderColors.info}`,
                     borderRadius: '12px',
                     padding: '24px',
-                    maxWidth: '900px',
-                    margin: '0 auto',
                     width: '100%'
                   }}
                 >
